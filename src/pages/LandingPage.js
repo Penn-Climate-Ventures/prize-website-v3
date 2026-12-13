@@ -1,6 +1,7 @@
 import React from 'react';
 import Navbar from '../components/NavBar';
 import Footer from '../components/Footer';
+import Countdown from '../components/countdown/countdown';
 import './LandingPage.css';
 
 const LandingPage = () => {
@@ -18,8 +19,8 @@ const LandingPage = () => {
         <div className="hero-content">
           <h1 className="title">UPenn Eco-Venture Challenge</h1>
           <p className="subheading">Preparing tomorrow's leaders to tackle today's climate crisis!</p>
-          <p className="subcountdown">THE 2026 COMPETITION HAS CONCLUDED</p>
-          <p className="subheading">Thank you to all participants! See you next year!</p>
+          <p className="subcountdown">THE 2027 COMPETITION HAS BEGUN! REGISTRATION OPENS IN</p>
+          <Countdown targetDate={new Date("2027-01-25T00:00:00")} />
           <img
             src={`${process.env.PUBLIC_URL}/double-arrow-down.png`}
             alt="Scroll down"

@@ -63,12 +63,12 @@ const Application = () => {
       <main className="main-content">
         <section className="section">
           <div className="content">
-            <h2 className="heading">The 2026 Competition Has Concluded</h2>
+            <h2 className="heading">The 2027 Competition Has Begun!</h2>
             <p>
-              Thank you to all participants! Check back next year for the 2027 competition.
-            </p>
-            <p>
-              Below you can find information about this year's competition for reference.
+              Registration opens 1/25/2027. Register and form your team of up to 5 members.
+              <br />
+              <br />
+              The deadline for the first round is 3/20/2027.
             </p>
           </div>
         </section>
@@ -79,24 +79,24 @@ const Application = () => {
 
         <section className="section schedule-section">
           <div className="content">
-            <h2 className="heading">2026 Timeline</h2>
+            <h2 className="heading">2027 Timeline</h2>
             
             <h3>Round 1: Registration &amp; Application Development</h3>
             <ul>
               <li>
-                <strong>Jan 26 – Registration Opens:</strong> Register and form your team (up to 5 members).
+                <strong>Jan 25 – Registration Opens:</strong> Register and form your team (up to 5 members).
               </li>
               <li>
                 <strong>Application Preparation:</strong> Begin drafting your 15 page slidedeck.
               </li>
               <li>
-                <strong>March 21 – First Round Submission Deadline:</strong> Submit your complete application by this date.
+                <strong>March 20 – First Round Submission Deadline:</strong> Submit your complete application by this date.
               </li>
               <li>
-                <strong>March 22, 7PM ET – Mandatory Opening Ceremony:</strong> Virtual opening event to get to know the competition, meet our sponsors, and hear insights from Penn alumni in the energy field.
+                <strong>March 21, 7PM ET – Mandatory Opening Ceremony:</strong> Virtual opening event to get to know the competition, meet our sponsors, and hear insights from Penn alumni in the energy field.
               </li>
               <li>
-                <strong>April 4 – First Round Results Announced:</strong> The top 4 teams per track will progress to the final round.
+                <strong>April 3 – First Round Results Announced:</strong> The top 4 teams per track will progress to the final round.
               </li>
             </ul>
 
@@ -116,10 +116,10 @@ const Application = () => {
             <h3>Final Round: Live Pitch Presentation</h3>
             <ul>
               <li>
-                <strong>April 11, 4-6PM ET – High School Track:</strong> Final round presentations for high school teams.
+                <strong>April 10, 4-6PM ET – High School Track:</strong> Final round presentations for high school teams.
               </li>
               <li>
-                <strong>April 12, 4-6PM ET – University Track:</strong> Final round presentations for university teams.
+                <strong>April 11, 4-6PM ET – University Track:</strong> Final round presentations for university teams.
               </li>
             </ul>
             <p>
