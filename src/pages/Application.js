@@ -70,6 +70,15 @@ const Application = () => {
               <br />
               The deadline for the first round is 3/20/2027.
             </p>
+
+            <a
+              href="https://ecoventurechallenege27.vercel.app/"
+              className="cta-button"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Application Form
+            </a>
           </div>
         </section>
 

@@ -21,6 +21,14 @@ const LandingPage = () => {
           <p className="subheading">Preparing tomorrow's leaders to tackle today's climate crisis!</p>
           <p className="subcountdown">THE 2027 COMPETITION HAS BEGUN! REGISTRATION OPENS IN</p>
           <Countdown targetDate={new Date("2027-01-25T00:00:00")} />
+          <a
+            href="https://ecoventurechallenege27.vercel.app/"
+            className="cta-button hero-apply"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Apply Now
+          </a>
           <img
             src={`${process.env.PUBLIC_URL}/double-arrow-down.png`}
             alt="Scroll down"
@@ -52,9 +60,9 @@ const LandingPage = () => {
 
         <section className="section">
           <div className="content">
-            <h2 className="heading">Up to $6,000 in prizes!</h2>
+            <h2 className="heading">Up to $10,000 in prizes!</h2>
             <p>
-              In The EcoVenture Challenge, participants compete for <b>up to $6,000 total prize pool</b>! Our mission with this cash prize is to inspire upcoming entrepreneurs and fuel personal environmental projects. We hope that our flexible prize money will motivate students and ultimately create Penn's most impactful sustainability competition yet.
+              In The EcoVenture Challenge, participants compete for <b>up to $10,000 total prize pool</b>! Our mission with this cash prize is to inspire upcoming entrepreneurs and fuel personal environmental projects. We hope that our flexible prize money will motivate students and ultimately create Penn's most impactful sustainability competition yet.
             </p>
           </div>
         </section>

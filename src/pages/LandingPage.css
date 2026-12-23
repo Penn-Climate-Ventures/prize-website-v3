@@ -235,3 +235,8 @@ body {
     font-size: 0.9rem;
   }
 }
+.hero-apply {
+  align-self: center;
+  margin: 25px auto 0 auto;
+  display: inline-block;
+}

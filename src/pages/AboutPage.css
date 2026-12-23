@@ -288,3 +288,39 @@ body {
     font-size: 1.3rem;
   }
 }
+
+/* 2026 additions */
+.winner-name {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.9rem;
+  color: #002657;
+  margin: 0;
+}
+
+.judges-grid {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 14px 30px;
+  text-align: left;
+}
+
+.judges-grid li {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.judges-grid .judge-school {
+  display: block;
+  color: #555;
+  font-size: 0.85rem;
+}
+
+.team-photo {
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  border-radius: 8px;
+}
