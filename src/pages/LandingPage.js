@@ -3,6 +3,7 @@ import Navbar from '../components/NavBar';
 import Footer from '../components/Footer';
 import Countdown from '../components/countdown/countdown';
 import './LandingPage.css';
+import { Link } from 'react-router-dom';
 
 const LandingPage = () => {
   return (
@@ -21,14 +22,13 @@ const LandingPage = () => {
           <p className="subheading">Preparing tomorrow's leaders to tackle today's climate crisis!</p>
           <p className="subcountdown">THE 2027 COMPETITION HAS BEGUN! REGISTRATION OPENS IN</p>
           <Countdown targetDate={new Date("2027-01-04T00:00:00")} />
-          <a
-            href="https://ecoventurechallenege27.vercel.app/"
+          <Link
+            to="/apply"
             className="cta-button hero-apply"
-            target="_blank"
-            rel="noopener noreferrer"
+            onClick={() => window.scrollTo({ top: 0 })}
           >
             Apply Now
-          </a>
+          </Link>
           <img
             src={`${process.env.PUBLIC_URL}/double-arrow-down.png`}
             alt="Scroll down"
