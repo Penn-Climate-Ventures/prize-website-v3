@@ -20,7 +20,7 @@ const LandingPage = () => {
           <h1 className="title">UPenn Eco-Venture Challenge</h1>
           <p className="subheading">Preparing tomorrow's leaders to tackle today's climate crisis!</p>
           <p className="subcountdown">THE 2027 COMPETITION HAS BEGUN! REGISTRATION OPENS IN</p>
-          <Countdown targetDate={new Date("2027-01-25T00:00:00")} />
+          <Countdown targetDate={new Date("2027-01-04T00:00:00")} />
           <a
             href="https://ecoventurechallenege27.vercel.app/"
             className="cta-button hero-apply"

@@ -65,9 +65,19 @@ const Application = () => {
           <div className="content">
             <h2 className="heading">The 2027 Competition Has Begun!</h2>
             <p>
-              Registration opens 1/25/2027. Register and form your team of up to 5 members.
-              <br />
-              <br />
+              Registration opens 1/4/2027. Register and form your team of up to 5 members.
+            </p>
+
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdoyAkAG88YKs1qT9C8UrqzhkbbfVfjHL9D1nLtxHrlWKv63g/viewform"
+              className="cta-button"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Registration Form
+            </a>
+
+            <p>
               The deadline for the first round is 3/20/2027.
             </p>
 
@@ -93,7 +103,7 @@ const Application = () => {
             <h3>Round 1: Registration &amp; Application Development</h3>
             <ul>
               <li>
-                <strong>Jan 25 – Registration Opens:</strong> Register and form your team (up to 5 members).
+                <strong>Jan 4 – Registration Opens:</strong> Register and form your team (up to 5 members).
               </li>
               <li>
                 <strong>Application Preparation:</strong> Begin drafting your 15 page slidedeck.
